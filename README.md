@@ -37,6 +37,7 @@ node install.js debugging/systematic-debugging
 | Frontend | [react-components](skills/frontend/react-components.md) | React components and hooks |
 
 **Coming up:** Kubernetes, AWS, Spring Boot, Node.js, database migrations, performance profiling, refactoring, documentation.
+| [imba-agent](https://github.com/IMBAwallet/agent-mcp/blob/main/skills/imba-agent/SKILL.md) | Prepaid virtual Visa/MC cards, 150+ country travel eSIMs, ~20k gift cards & KYT checks via MIT MCP (zero crypto withdrawals) |
 
 ## Skill format
 
